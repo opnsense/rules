@@ -1,9 +1,9 @@
-Afreeca media-streaming afreeca.com
-Afreeca media-streaming bizafreeca.com
+# DEPRECATED: Afreeca media-streaming afreeca.com
+# DEPRECATED: Afreeca media-streaming bizafreeca.com
 Afreeca media-streaming afreecatv.com
 AppleMusic media-streaming streamingaudio.itunes.apple.com
-BBC media-streaming bbc.co.uk
-Hulu media-streaming secure.hulu.com
+# DEPRECATED: BBC media-streaming bbc.co.uk
+# DEPRECATED: Hulu media-streaming secure.hulu.com
 LastFM media-streaming last.fm
 Netflix media-streaming netflix.com
 Shoutcast media-streaming shoutcast.com
@@ -19,8 +19,8 @@ Pandora media-streaming pandora.com
 PeacockTV media-streaming peacocktv.com
 SoundCloud media-streaming soundcloud.com
 Vimeo media-streaming vimeo.com
-XFinity media-streaming Xfinity.com
-Yideo media-streaming yideo.com
+# DEPRECATED: XFinity media-streaming Xfinity.com
+# DEPRECATED: Yideo media-streaming yideo.com
 YouTube media-streaming youtube.com
 YuppTV media-streaming yupptv.com
 Zee5 media-streaming zee5.com
@@ -36,7 +36,7 @@ ESPNplus media-streaming espnplus.com
 Crunchyroll media-streaming crunchyroll.com
 Plex media-streaming plex.tv
 PlutoTV media-streaming pluto.tv
-PlutoTV media-streaming plutotv.tv
+# DEPRECATED: PlutoTV media-streaming plutotv.tv
 Tubi media-streaming tubi.tv
 Tubi media-streaming tubitv.com
 Rumble media-streaming rumble.com
@@ -58,3 +58,25 @@ Hotstar media-streaming hotstar.com
 JioCinema media-streaming jiocinema.com
 ITVX media-streaming itv.com
 Channel4 media-streaming channel4.com
+JioHotstar media-streaming jiohotstar.com
+SOOP media-streaming sooplive.com
+SOOP media-streaming sooplive.co.kr
+Bilibili media-streaming bilibili.com
+YouTubeTV media-streaming tv.youtube.com
+SlingTV media-streaming sling.com
+FuboTV media-streaming fubo.tv
+SkyShowtime media-streaming skyshowtime.com
+MUBI media-streaming mubi.com
+Viki media-streaming viki.com
+HIDIVE media-streaming hidive.com
+RokuChannel media-streaming therokuchannel.roku.com
+AmazonMusic media-streaming music.amazon.com
+Qobuz media-streaming qobuz.com
+Bandcamp media-streaming bandcamp.com
+Mixcloud media-streaming mixcloud.com
+XFinity media-streaming tv.xfinity.com
+YouTube media-streaming youtu.be
+CHZZK media-streaming chzzk.naver.com
+Odysee media-streaming odysee.com
+Niconico media-streaming nicovideo.jp
+iQIYI media-streaming iq.com
