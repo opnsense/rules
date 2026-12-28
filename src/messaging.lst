@@ -1,12 +1,12 @@
-050Plus messaging 050plus.com
+# DEPRECATED: 050Plus messaging 050plus.com
 Dingtalk messaging im.dingtalk.com
 Dingtalk messaging dingtalkapps.com
 GaduGadu messaging gg.pl
 GaduGadu messaging gadu-gadu.pl
 IMO.IM messaging imo.im
-Kik_Messenger messaging apikik.com
+# DEPRECATED: Kik_Messenger messaging apikik.com
 Kik_Messenger messaging kik.com
-Net2Phone messaging net2phone.com
+# DEPRECATED: Net2Phone messaging net2phone.com
 WeChat messaging wechat.com
 WeChat messaging weixin.qq.com
 YiXin messaging yixin.im
@@ -21,8 +21,8 @@ Telegram messaging telegram.org
 Telegram messaging telegram.me
 Telegram messaging t.me
 Signal messaging signal.org
-Skype messaging skype.com
-Skype messaging skypeassets.com
+# DEPRECATED: Skype messaging skype.com
+# DEPRECATED: Skype messaging skypeassets.com
 Teams messaging teams.microsoft.com
 Teams messaging teams.live.com
 Messenger messaging messenger.com
@@ -35,5 +35,20 @@ Element messaging element.io
 Matrix messaging matrix.org
 Session messaging getsession.org
 KakaoTalk messaging kakaotalk.com
-KakaoTalk messaging kakao.com
+# DEPRECATED: KakaoTalk messaging kakao.com
 Google_Meet messaging meet.google.com
+Teams messaging teams.cloud.microsoft
+WhatsApp messaging wa.me
+Zoom messaging zoom.us
+Zoom messaging zoom.com
+Webex messaging webex.com
+Jitsi messaging meet.jit.si
+Zulip messaging zulipchat.com
+Zalo messaging zalo.me
+QQ messaging im.qq.com
+GroupMe messaging groupme.com
+SimpleX messaging simplex.chat
+KakaoTalk messaging talk.kakao.com
+KakaoTalk messaging katalk.kakao.com
+Lark messaging larksuite.com
+Lark messaging feishu.cn

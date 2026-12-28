@@ -23,7 +23,7 @@ OneDrive file-transfer onedrive.com
 iCloud file-transfer icloud-content.com
 Proton_Drive file-transfer drive.proton.me
 pCloud file-transfer pcloud.com
-pCloud file-transfer transfer.pcloud.com
+# DEPRECATED: pCloud file-transfer transfer.pcloud.com
 Terabox file-transfer terabox.com
 Terabox file-transfer teraboxapp.com
 Gofile file-transfer gofile.io
@@ -57,3 +57,21 @@ Katfile file-transfer katfile.com
 Nitroflare file-transfer nitroflare.com
 Keep2Share file-transfer k2s.cc
 Keep2Share file-transfer keep2share.cc
+Google_Drive file-transfer drive.usercontent.google.com
+SharePoint file-transfer sharepoint.com
+Yandex_Disk file-transfer disk.yandex.com
+Yandex_Disk file-transfer disk.yandex.ru
+Baidu_Netdisk file-transfer pan.baidu.com
+Cloud_Mail_ru file-transfer cloud.mail.ru
+Filen file-transfer filen.io
+Koofr file-transfer koofr.net
+kDrive file-transfer kdrive.infomaniak.com
+Jottacloud file-transfer jottacloud.com
+PairDrop file-transfer pairdrop.net
+Hightail file-transfer hightail.com
+File_io file-transfer file.io
+Buzzheavier file-transfer buzzheavier.com
+LimeWire file-transfer limewire.com
+WeTransfer file-transfer we.tl
+Depositfiles file-transfer dfiles.com
+Aliyun_Drive file-transfer alipan.com

@@ -2,14 +2,14 @@ Outlook.com mail outlook.com
 Outlook.com mail outlook.office365.com
 Outlook.com mail outlook.office.com
 Outlook.com mail outlook.live.com
-Hotmail mail outlook.live.com
+# DEPRECATED: Hotmail mail outlook.live.com
 GMX mail gmx.de 
 GMX mail gmx.at
 GMX mail gmx.ch
 GMX mail gmx.co
 GMX mail gmx.net
 GMX mail gmx.co.uk
-mail.ru mail mail.ru
+# DEPRECATED: mail.ru mail mail.ru
 mail.ru mail attachmail.ru
 mail.ru mail imgsmail.ru
 Gmail mail mail.google.com
@@ -24,7 +24,7 @@ T-Online_Mail mail e-mail.t-online.de
 Apple_Mail mail mail.mac.com
 # DEPRECATED: iCloud_Mail mail icloud.com
 iCloud_Mail mail mail.icloud.com
-ProtonMail mail proton.me
+# DEPRECATED: ProtonMail mail proton.me
 ProtonMail mail protonmail.com
 ProtonMail mail protonmail.ch
 Zoho_Mail mail mail.zoho.eu
@@ -69,3 +69,22 @@ Yahoo_Mail mail ymail.com
 Yahoo_Mail mail rocketmail.com
 Zoho_Mail mail mail.zoho.com.au
 Zoho_Mail mail mail.zoho.jp
+Outlook.com mail outlook.cloud.microsoft
+Tuta mail tuta.io
+QQ_Mail mail mail.qq.com
+NetEase_Mail mail mail.163.com
+NetEase_Mail mail mail.126.com
+Naver_Mail mail mail.naver.com
+Daum_Mail mail mail.daum.net
+Infomaniak_Mail mail mail.infomaniak.com
+Seznam_Mail mail email.seznam.cz
+WP_Mail mail poczta.wp.pl
+Onet_Mail mail poczta.onet.pl
+Rambler_Mail mail mail.rambler.ru
+Temp_Mail mail temp-mail.org
+Guerrilla_Mail mail guerrillamail.com
+10MinuteMail mail 10minutemail.com
+ProtonMail mail mail.proton.me
+mail.ru mail e.mail.ru
+mail.ru mail imap.mail.ru
+mail.ru mail smtp.mail.ru
